@@ -51,3 +51,5 @@ npm run seed     # resets DB to 10 sample products, clears orders
 npm run dev      # starts backend (port 8000) + frontend (port 5173)
 npm test         # Vitest + pytest (13 + 11 pass; 6 order integration tests fail — see above)
 ```
+
+Completed at 11:00 on 05/12/2026.
