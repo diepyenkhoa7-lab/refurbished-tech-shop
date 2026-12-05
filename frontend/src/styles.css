@@ -1,0 +1,48 @@
+/* Brand variables */
+:root {
+  --color-sea-green: #06D6A0;
+  --color-marigold: #FFC145;
+  --color-coral: #F78C6B;
+  --color-cerulean: #118AB2;
+  --color-raspberry: #EF476F;
+  --color-midnight: #073B4C;
+  --color-sea-mist: #CDD8DB;
+
+  --font-heading: 'Instrument Sans', sans-serif;
+  --font-body: 'Instrument Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: #F0F4F5;
+  color: var(--color-midnight);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--color-midnight);
+}
+
+a {
+  color: var(--color-midnight);
+}
+
+button {
+  font-family: var(--font-body);
+}
+
+input, select, textarea {
+  font-family: var(--font-body);
+  color: var(--color-midnight);
+}
+
+main {
+  min-height: calc(100vh - 56px);
+}
