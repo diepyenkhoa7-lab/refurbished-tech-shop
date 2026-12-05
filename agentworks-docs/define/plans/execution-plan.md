@@ -122,7 +122,7 @@ OPERATE PHASE
 - [ ] ~~Infrastructure Design~~ — SKIPPED
   - **Rationale**: Runs locally only; no cloud infra
 - [ ] Implementation — EXECUTE (always)
-  - **Rationale**: Build the full Take Ownership web shop as a single unit
+  - **Status**: COMPLETE
 - [ ] Build and Verify — EXECUTE (always)
   - **Rationale**: `npm test` must pass: Vitest + pytest (shipping + stock) + Playwright E2E
 

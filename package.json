@@ -7,7 +7,7 @@
     "postinstall": "uv sync",
     "dev": "concurrently \"uv run uvicorn backend.app.main:app --reload --port 8000\" \"npm run dev --workspace=frontend\"",
     "seed": "uv run python -m backend.seed",
-    "test": "npm run test --workspace=frontend && uv run pytest backend/tests -v && npx playwright test"
+    "test": "npm run test --workspace=frontend && uv run python -m pytest backend/tests -v && npx playwright test"
   },
   "devDependencies": {
     "concurrently": "^8.2.2",

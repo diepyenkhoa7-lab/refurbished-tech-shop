@@ -28,3 +28,11 @@
 **Context**: Awaiting user approval
 
 ---
+
+## Steering — Stop fixing test_orders
+**Timestamp**: 2026-12-05T03:36:00Z
+**User Message**: "Dừng sửa test_orders. Hãy đảm bảo npm install, npm run seed, npm run dev chạy được và trang chủ hiện đủ sản phẩm. Test nào còn lỗi thì ghi vào SUBMISSION.md, đừng sửa tiếp."
+**Agent Reply**: Stopped test_orders fixes. Verified npm install ✅, npm run seed ✅ (10 products loaded), backend serves all 10 products ✅, Vitest 13/13 ✅. Documented failing test_orders (6 tests) and E2E (not run) in SUBMISSION.md.
+**Context**: Live steering during Implementation phase
+
+---
